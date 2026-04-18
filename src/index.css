@@ -1,0 +1,73 @@
+/* ===== CINEMATIC THEME VARIABLES ===== */
+:root {
+  --bg-primary: #0a0a0a;
+  --bg-secondary: #111111;
+  --bg-card: #1a1a1a;
+  --bg-card-hover: #222222;
+
+  --gold: #f5a623;
+  --gold-light: #ffc85a;
+  --gold-dark: #c4821a;
+
+  --white: #ffffff;
+  --white-muted: #cccccc;
+  --white-dim: #888888;
+
+  --red-accent: #c0392b;
+  --red-muted: #922b21;
+
+  --risk-low: #27ae60;
+  --risk-medium: #f39c12;
+  --risk-high: #e74c3c;
+
+  --border: #2a2a2a;
+  --border-gold: #f5a62344;
+
+  --shadow-card: 0 4px 24px rgba(0, 0, 0, 0.6);
+  --shadow-gold: 0 0 20px rgba(245, 166, 35, 0.15);
+
+  --transition: 250ms ease;
+  --transition-slow: 400ms ease;
+
+  --font-heading: 'Georgia', serif;
+  --font-body: 'Segoe UI', sans-serif;
+
+  --radius: 10px;
+  --radius-sm: 6px;
+}
+
+/* ===== GLOBAL RESET ===== */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--white);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-heading);
+  color: var(--white);
+  line-height: 1.2;
+}
+
+a {
+  color: var(--gold);
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+  font-family: var(--font-body);
+}
+
+input, select, textarea {
+  font-family: var(--font-body);
+}
